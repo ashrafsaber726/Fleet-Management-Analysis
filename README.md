@@ -57,7 +57,7 @@ This dashboard solves these challenges by providing a centralized analytical sol
 * Analyzes **Cost per KM by Trailer Type**
 * Helps identify high-cost operational areas
 
-![Alt Text](Fleet_Cost.png)
+![Alt Text](Fleet_Costs.png)
 
 ---
 
